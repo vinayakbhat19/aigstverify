@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Notifications</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#8CCBFF;--v:#9B6CFF;--c:#22D3EE}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.n{display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:68px;border-bottom:1px solid var(--bd)}.n:last-child{border:0}
+.ic{width:42px;height:42px;border-radius:14px;flex:none;color:var(--ink);display:flex;align-items:center;justify-content:center}
+.h{margin:16px 4px 8px;font-size:14px;font-weight:700;color:var(--mu)}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="dark" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <div style="display:flex;align-items:center;justify-content:space-between"><a href="Home.html" aria-label="Back" style="width:44px;height:44px;margin-left:-8px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a><a href="Notifications.html" style="font-size:14px;font-weight:700;color:var(--mu)">Settings</a></div>
+  <h1 class="t" style="margin:2px 0 0;font-size:40px;line-height:1">Notifications</h1>
+  <div class="h">New</div>
+  <div style="border-radius:26px;background:var(--s1);overflow:hidden">
+    <a href="SignalMine.html" class="n"><span class="ic" style="background:var(--p)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:15px">2 replies to your signal</b><span style="font-size:13px;color:var(--mu)">Rohan M. and Meera D. · 5 min ago</span></span></a>
+    <a href="EventDetail.html" class="n"><span class="ic" style="background:var(--y)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg></span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:15px">Venue changed: Quiz is now in the Auditorium</b><span style="font-size:13px;color:var(--mu)">Fiesta'26 · 1 h ago</span></span></a>
+  </div>
+  <div class="h">Earlier</div>
+  <div style="border-radius:26px;background:var(--s1);overflow:hidden">
+    <a href="MyQr.html" class="n"><span class="ic" style="background:var(--c)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:15px">Hackathon marked paid</b><span style="font-size:13px;color:var(--mu)">Registration desk · yesterday</span></span></a>
+    <a href="SignalSearch.html" class="n"><span class="ic" style="background:var(--v)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:15px">New signal near you: Cricket, 1 spot left</b><span style="font-size:13px;color:var(--mu)">400 m · yesterday</span></span></a>
+  </div>
+</main>
+</div>
+</body></html>

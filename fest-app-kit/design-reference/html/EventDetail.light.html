@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Event</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE;--ok:#3DDC97;--bad:#FF6B6B}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB;--ok:#0C7A4B;--bad:#B42318}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.row{display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:60px}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<div style="position:relative;height:300px;background:var(--y);color:var(--ink);padding:54px 20px 0;overflow:hidden;border-radius:0 0 36px 36px">
+  <svg width="300" height="300" viewBox="0 0 120 120" style="position:absolute;right:-90px;top:-20px;opacity:.18" aria-hidden="true"><g fill="none" stroke="#0A0A0A" stroke-width="9" stroke-linecap="round"><path d="M44.4 76.4A22 22 0 0 1 75.6 76.4"/><path d="M33.1 65.1A38 38 0 0 1 86.9 65.1"/><path d="M21.8 53.8A54 54 0 0 1 98.2 53.8"/></g><circle cx="60" cy="92" r="9" fill="#0A0A0A"/></svg>
+  <a href="Home.html" aria-label="Back" style="position:relative;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+  <div style="position:absolute;left:20px;right:20px;bottom:26px"><span style="display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:14px;background:var(--ink);color:#fff;font-size:12px;font-weight:700">Competition</span> <a href="FestHome.html" style="display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:14px;border:1.5px solid var(--ink);font-size:12px;font-weight:800">Part of Fiesta'26 ›</a><h1 class="t" style="margin:12px 0 0;font-size:38px;line-height:1">CSE: 24-hour Hackathon</h1></div>
+</div>
+<main class="pg" style="padding:18px 20px 0">
+  <div style="border-radius:24px;background:var(--s1);overflow:hidden">
+    <div class="row" style="border-bottom:1px solid var(--bd)"><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:13px;color:var(--mu)">When</span><b style="font-size:16px">Today, 9:30 AM to tomorrow 9:30 AM</b></span></div>
+    <a href="FestMap.html" class="row" style="border-bottom:1px solid var(--bd)"><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:13px;color:var(--mu)">Where</span><b style="font-size:16px">CSE Block, Lab 3</b></span><span style="font-size:14px;font-weight:700;color:var(--c)">Map</span></a>
+    <div class="row"><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:13px;color:var(--mu)">Fee</span><b style="font-size:16px">₹200 · paid at the registration desk</b></span></div>
+  </div>
+  <p style="margin:14px 4px 0;font-size:15px;line-height:23px;color:var(--mu)">Teams of up to 3. Build anything in 24 hours. Rules and judging are shared at the opening.</p>
+  <div style="margin-top:14px;border-radius:24px;background:var(--s1);display:flex;align-items:center;gap:12px;padding:14px 16px"><span style="width:44px;height:44px;border-radius:50%;background:var(--c);color:var(--ink);font-weight:800;display:flex;align-items:center;justify-content:center">RS</span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Rahul S.</b><span style="font-size:13px;color:var(--mu)">Event coordinator</span></span><a href="tel:+919800040451" style="height:40px;padding:0 16px;border-radius:20px;border:1.5px solid var(--bd);font-size:14px;font-weight:700;display:inline-flex;align-items:center">Call</a></div>
+</main>
+<div style="position:absolute;left:14px;right:14px;bottom:20px;height:72px;border-radius:36px;background:var(--s2);display:flex;align-items:center;gap:12px;padding:0 10px 0 22px"><span style="flex:1;display:flex;flex-direction:column"><b class="t" style="font-size:22px">₹200</b><span style="font-size:12px;color:var(--mu)">24 seats left</span></span><a href="SelfRegister.html" style="height:52px;padding:0 28px;border-radius:26px;background:var(--y);color:var(--ink);font-weight:800;font-size:16px;display:inline-flex;align-items:center">Register</a></div>
+</div>
+</body></html>

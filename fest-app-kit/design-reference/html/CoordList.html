@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Registered list, mark present</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE;--nav:#0E0E12;--ok:#3DDC97}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB;--ok:#0C7A4B}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.nav{position:absolute;left:14px;right:14px;bottom:20px;height:68px;border-radius:34px;background:var(--nav);border:1px solid #2A2A33;display:flex;align-items:center;justify-content:space-around;perspective:700px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.nv{width:64px;height:54px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10px;font-weight:700;color:#A5A5B0;transform-style:preserve-3d}
+.nv.on{transform:translateY(-12px) rotateX(16deg);background:var(--cl);color:#0A0A0A;box-shadow:0 12px 18px -4px var(--cl);animation:lift .5s cubic-bezier(.2,1.4,.4,1) both}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.r{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 16px;min-height:64px;border-bottom:1px solid var(--bd)}.r:last-child{border:0}
+.mk{height:40px;padding:0 14px;border-radius:20px;background:var(--p);color:var(--ink);font-size:13px;font-weight:800;display:inline-flex;align-items:center;white-space:nowrap}
+input{width:100%;height:50px;border-radius:25px;border:2px solid var(--c);background:var(--s1);color:var(--tx);font:inherit;font-size:16px;font-weight:600;padding:0 20px;outline:none}
+@keyframes lift{from{transform:none;background:transparent}to{transform:translateY(-12px) rotateX(16deg)}}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="dark" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <span style="font-size:14px;font-weight:600;color:var(--mu)">Quiz: Open · only you see this list</span>
+  <h1 class="t" style="margin:2px 0 0;font-size:38px;line-height:1">Registered</h1>
+  <input aria-label="Search by number or name" value="FST-04" style="margin-top:14px">
+  <div style="margin:8px 6px 8px;font-size:12px;color:var(--mu)">Lost QR? Search the number or name and mark them present.</div>
+  <div style="border-radius:24px;background:var(--s1);overflow:hidden">
+    <div class="r"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Rohan Mehta</b><span style="font-size:12px;color:var(--mu)">FST-0412 · BVB College</span></span><b style="font-size:13px;color:var(--ok);padding-right:6px">Present</b></div>
+    <div class="r"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Anjali Rao</b><span style="font-size:12px;color:var(--mu)">FST-0417 · SDMCET</span></span><a href="CoordList.html" class="mk">Mark present</a></div>
+    <div class="r"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Divya S.</b><span style="font-size:12px;color:var(--mu)">FST-0431 · SDMCET</span></span><a href="CoordList.html" class="mk">Mark present</a></div>
+    <div class="r"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Zoya A.</b><span style="font-size:12px;color:var(--mu)">FST-0440 · Jain College · <b>Not paid</b></span></span><a href="CoordList.html" class="mk">Mark present</a></div>
+  </div>
+  <div style="margin:8px 6px 0;font-size:12px;line-height:18px;color:var(--mu)">A hand mark is saved with your name and the time.</div>
+</main>
+<nav class="nav" aria-label="Coordinator">
+  <a class="nv" href="CoordHome.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/></svg>Home</a>
+  <a class="nv" href="CoordScan.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"/></svg>Scan</a>
+  <a class="nv on" style="--cl:var(--p)" href="CoordList.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>List</a>
+  <a class="nv" href="CoordWinners.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM12 13v4M8 20h8"/></svg>Winners</a>
+</nav>
+</div>
+</body></html>

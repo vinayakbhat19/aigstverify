@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Step 1: name, logo, theme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.f{display:flex;align-items:center;gap:12px;padding:0 18px;min-height:56px;border-bottom:1px solid var(--bd)}.f:last-child{border:0}
+.f label{width:84px;font-size:14px;color:var(--mu);flex:none}
+.f input{flex:1;min-width:0;height:44px;background:transparent;border:0;color:var(--tx);font:inherit;font-size:16px;font-weight:600;outline:none}
+.f input:focus-visible{outline:2px solid var(--v);outline-offset:2px;border-radius:8px}
+.sw{width:44px;height:44px;border-radius:50%;flex:none}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="dark" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <div style="display:flex;align-items:center;gap:10px"><a href="HostHub.html" aria-label="Back to the 7 steps" style="width:44px;height:44px;margin-left:-8px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a><span style="flex:1;font-size:14px;font-weight:600;color:var(--mu)">Step 1 of 7</span></div>
+  <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:5px" role="img" aria-label="Step 1 of 7"><span style="height:6px;border-radius:3px;background:var(--y)"></span><span style="height:6px;border-radius:3px;background:var(--s3)"></span><span style="height:6px;border-radius:3px;background:var(--s3)"></span><span style="height:6px;border-radius:3px;background:var(--s3)"></span><span style="height:6px;border-radius:3px;background:var(--s3)"></span><span style="height:6px;border-radius:3px;background:var(--s3)"></span><span style="height:6px;border-radius:3px;background:var(--s3)"></span></div>
+  <h1 class="t" style="margin:16px 0 0;font-size:36px;line-height:1">Name, logo<br>and theme</h1>
+  <div style="margin-top:14px;border-radius:26px;background:var(--s1);overflow:hidden">
+    <div class="f"><label for="n">Event name</label><input id="n" value="Fiesta'26"></div>
+    <div class="f"><label for="t">Tagline</label><input id="t" value="Three days of SDMCET"></div>
+    <div class="f"><label for="d1">Starts</label><input id="d1" value="25 Nov 2026"></div>
+    <div class="f"><label for="d2">Ends</label><input id="d2" value="27 Nov 2026"></div>
+  </div>
+  <div style="margin-top:12px;display:flex;gap:12px;align-items:center"><a href="HostBasics.html" style="width:84px;height:84px;border-radius:24px;border:2px dashed var(--s3);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:12px;font-weight:700;color:var(--mu)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg>Logo</a><div style="flex:1"><div style="font-size:14px;font-weight:600;color:var(--mu)">Theme colour</div><div style="margin-top:8px;display:flex;gap:10px"><span class="sw" style="background:var(--y);outline:3px solid var(--tx);outline-offset:2px"></span><span class="sw" style="background:var(--p)"></span><span class="sw" style="background:var(--v)"></span><span class="sw" style="background:var(--c)"></span></div></div></div>
+</main>
+<div style="position:absolute;left:14px;right:14px;bottom:24px;display:flex;gap:10px"><a href="HostHub.html" style="width:110px;height:58px;border-radius:29px;background:var(--s2);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center">Save</a><a href="HostSchedule.html" style="flex:1;height:58px;border-radius:29px;background:var(--y);color:var(--ink);font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center">Next: Schedule</a></div>
+</div>
+</body></html>

@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signals opening animation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000000}
+.sp{--y:#FFD60A;--pink:#FF4FD8;--purple:#9B6CFF;--cyan:#22D3EE;--lime:#C6FF3D;--orange:#FF9F43;--text:#F4F2FA;--muted:#BDB8CF}
+.sp .arc{fill:none;stroke-width:9;stroke-linecap:round}
+.sp .a1{stroke:var(--y)}.sp .a2{stroke:var(--pink)}.sp .a3{stroke:var(--purple)}
+.sp .dot{fill:var(--cyan);transform-box:fill-box;transform-origin:center}
+.sp .ripple{position:absolute;left:50%;top:76.7%;width:30%;aspect-ratio:1;margin:-15% 0 0 -15%;border-radius:50%;border:2px solid var(--purple);opacity:0;z-index:1}
+.sp .word{position:relative;display:flex;justify-content:center;font-family:'Bungee',sans-serif;font-weight:400;font-size:45px;line-height:1;margin:0}
+.sp .l{display:inline-block;width:.82em;text-align:center;text-shadow:3px 3px 0 rgba(255,255,255,.08)}
+.sp .l:nth-child(1){color:var(--purple)}.sp .l:nth-child(2){color:var(--text)}.sp .l:nth-child(3){color:var(--y)}.sp .l:nth-child(4){color:var(--pink)}.sp .l:nth-child(5){color:var(--cyan)}.sp .l:nth-child(6){color:var(--lime)}.sp .l:nth-child(7){color:var(--orange)}
+.sp .frame{position:absolute;inset:-14px -16px -10px;border:3px solid var(--y);border-radius:20px;box-shadow:5px 5px 0 var(--pink);pointer-events:none}
+.sp .boom{position:absolute;left:50%;top:50%;width:1.5em;height:1.5em;margin:-.75em 0 0 -.75em;border-radius:50%;border:3px solid var(--y);opacity:0;pointer-events:none}
+.sp .boom::before,.sp .boom::after{content:"";position:absolute;inset:-.35em;border-radius:50%;border:2px dashed var(--pink)}
+.sp .boom::after{inset:-.7em;border-color:var(--cyan);border-style:dotted}
+.sp .l{animation:letter 2.5s both;animation-delay:calc(.1s + var(--i) * .04s)}
+.sp .boom{animation:boom .9s ease-out .95s both}
+.sp .word{animation:shake .5s .98s both}
+.sp .frame{animation:framein .55s cubic-bezier(.2,1.4,.4,1) 2.95s both}
+.sp .dot{animation:pop .6s cubic-bezier(.3,1.8,.5,1) 4.0s both}
+.sp .arc{stroke-dasharray:1;animation-name:draw,ping;animation-duration:.6s,2.4s;animation-iteration-count:1,infinite;animation-fill-mode:both,none}
+.sp .a1{animation-delay:4.3s,6.2s}.sp .a2{animation-delay:4.6s,6.4s}.sp .a3{animation-delay:4.9s,6.6s}
+.sp .ripple{animation:ripple 3s ease-out infinite}
+.sp .r1{animation-delay:5.4s}.sp .r2{animation-delay:6.4s}.sp .r3{animation-delay:7.4s}
+.sp .tag{animation:rise .8s ease-out 5.5s both}
+@keyframes letter{0%{transform:translate(var(--sx),var(--sy)) rotate(var(--sr));opacity:0;animation-timing-function:cubic-bezier(.15,.8,.3,1)}8%{opacity:1}30%{transform:translate(var(--cx),var(--cy)) rotate(var(--cr));animation-timing-function:cubic-bezier(.2,.9,.4,1)}42%{transform:translate(var(--bx),var(--by)) rotate(var(--br));animation-timing-function:cubic-bezier(.55,0,.9,.6)}60%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr));animation-timing-function:ease-out}68%{transform:translate(var(--fx),calc(var(--fy) - .22em)) rotate(var(--fr));animation-timing-function:ease-in}74%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr));animation-timing-function:cubic-bezier(.3,1.35,.5,1)}100%{transform:none}}
+@keyframes boom{0%{transform:scale(.2);opacity:.95}100%{transform:scale(3.4);opacity:0}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-4px,2px)}40%{transform:translate(4px,-3px)}60%{transform:translate(-3px,-2px)}80%{transform:translate(2px,3px)}}
+@keyframes framein{0%{clip-path:inset(0 100% 0 0);transform:scale(1.12)}60%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 0);transform:none}}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.5)}100%{transform:scale(1)}}
+@keyframes draw{0%{stroke-dashoffset:1;opacity:0}1%{stroke-dashoffset:1;opacity:1}100%{stroke-dashoffset:0;opacity:1}}
+@keyframes ping{0%,70%,100%{opacity:1}35%{opacity:.35}}
+@keyframes ripple{0%{transform:scale(.4);opacity:.6}100%{transform:scale(5);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.sp .l,.sp .boom,.sp .word,.sp .frame,.sp .dot,.sp .arc,.sp .ripple,.sp .tag{animation:none!important;opacity:1!important}.sp .ripple{opacity:0!important}}
+</style>
+</head><body>
+
+<div class="sp" style="--vw: 3.9px; --vh: 8.44px; width: 390px; height: 844px; position: relative; box-sizing: border-box; background: #000000; font-family: Inter, system-ui, sans-serif; color: #F4F2FA; overflow: hidden; display: flex; align-items: center; justify-content: center">
+
+  <a href="Welcome.html" style="position: absolute; right: 16px; top: 16px; z-index: 5; height: 44px; padding: 0 14px; display: flex; align-items: center; font-size: 13px; font-weight: 600; color: #BDB8CF; text-decoration: none">Skip</a>
+
+  
+
+  
+<div style="position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 20px; margin-top: -40px">
+    <div role="img" aria-label="Signals logo" style="position: relative; width: 150px; height: 150px">
+      <span class="ripple r1"></span><span class="ripple r2"></span><span class="ripple r3"></span>
+      <svg viewBox="0 0 120 120" aria-hidden="true" style="position: relative; width: 100%; height: 100%; overflow: visible; z-index: 2">
+        <path class="arc a3" pathLength="1" d="M21.8 53.8A54 54 0 0 1 98.2 53.8"></path>
+        <path class="arc a2" pathLength="1" d="M33.1 65.1A38 38 0 0 1 86.9 65.1"></path>
+        <path class="arc a1" pathLength="1" d="M44.4 76.4A22 22 0 0 1 75.6 76.4"></path>
+        <circle class="dot" cx="60" cy="92" r="9"></circle>
+      </svg>
+    </div>
+    <div style="position: relative; display: inline-block; padding: 0 4px">
+      <h1 class="word" aria-label="Signals">
+        <span class="l" style="--i:0;--sx:calc(-60 * var(--vw));--sy:calc(-34 * var(--vh));--sr:-540deg;--cx:2.46em;--cy:-0.15em;--cr:-20deg;--bx:0.33em;--by:-0.95em;--br:60deg;--fx:0.51em;--fy:1.05em;--fr:-100deg" aria-hidden="true">S</span>
+        <span class="l" style="--i:1;--sx:calc(68 * var(--vw));--sy:calc(10 * var(--vh));--sr:630deg;--cx:1.79em;--cy:0.25em;--cr:30deg;--bx:1.97em;--by:-1.15em;--br:-80deg;--fx:1.12em;--fy:1.17em;--fr:160deg" aria-hidden="true">I</span>
+        <span class="l" style="--i:2;--sx:calc(-76 * var(--vw));--sy:calc(-18 * var(--vh));--sr:-720deg;--cx:0.72em;--cy:-0.30em;--cr:-40deg;--bx:-0.99em;--by:-1.35em;--br:100deg;--fx:-0.46em;--fy:1.05em;--fr:-220deg" aria-hidden="true">G</span>
+        <span class="l" style="--i:3;--sx:calc(60 * var(--vw));--sy:calc(24 * var(--vh));--sr:540deg;--cx:0.00em;--cy:0.10em;--cr:50deg;--bx:0.90em;--by:-0.95em;--br:-60deg;--fx:0.35em;--fy:1.17em;--fr:100deg" aria-hidden="true">N</span>
+        <span class="l" style="--i:4;--sx:calc(-68 * var(--vw));--sy:calc(-30 * var(--vh));--sr:-630deg;--cx:-0.72em;--cy:0.30em;--cr:-20deg;--bx:-1.56em;--by:-1.15em;--br:80deg;--fx:-0.84em;--fy:1.05em;--fr:-160deg" aria-hidden="true">A</span>
+        <span class="l" style="--i:5;--sx:calc(76 * var(--vw));--sy:calc(6 * var(--vh));--sr:720deg;--cx:-1.79em;--cy:-0.20em;--cr:30deg;--bx:0.58em;--by:-1.35em;--br:-100deg;--fx:0.18em;--fy:1.17em;--fr:220deg" aria-hidden="true">L</span>
+        <span class="l" style="--i:6;--sx:calc(-60 * var(--vw));--sy:calc(-12 * var(--vh));--sr:-540deg;--cx:-2.41em;--cy:0.20em;--cr:-40deg;--bx:-2.13em;--by:-0.95em;--br:60deg;--fx:-1.21em;--fy:1.05em;--fr:-100deg" aria-hidden="true">S</span>
+      </h1>
+      <span class="boom" aria-hidden="true"></span>
+      <span class="frame" aria-hidden="true"></span>
+    </div>
+    <p class="tag" style="margin: 6px 0 0; font-size: 15px; line-height: 22px; color: #BDB8CF; text-align: center">Find your people. Host your event.</p>
+  </div></div>
+</body></html>

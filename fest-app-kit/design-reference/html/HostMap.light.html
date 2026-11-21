@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Step 5: map venues and stalls</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE;--g:#15151B;--b:#1E1E26;--r:#2A2A33}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB;--g:#E6EBDD;--b:#DAD5C7;--r:#FFFFFF}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.pin{position:absolute;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%)}
+.pin b{width:30px;height:30px;border-radius:50%;color:var(--ink);font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 12px rgba(0,0,0,.35)}
+.pin span{margin-top:3px;font-size:11px;font-weight:700;background:var(--s1);padding:2px 8px;border-radius:9px;white-space:nowrap}
+.pl{display:flex;align-items:center;gap:12px;padding:8px 16px;min-height:50px;border-bottom:1px solid var(--bd)}.pl:last-child{border:0}
+.n{width:26px;height:26px;border-radius:50%;flex:none;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<div style="position:absolute;left:0;right:0;top:0;height:380px;background:var(--g)">
+<svg width="390" height="380" viewBox="0 0 390 380" role="img" aria-label="Campus map with registration desk, main stage, auto expo, stalls and venues">
+  <rect width="390" height="380" fill="var(--g)"/>
+  <rect x="-10" y="200" width="410" height="16" fill="var(--r)"/><rect x="180" y="100" width="16" height="280" fill="var(--r)"/>
+  <rect x="22" y="130" width="130" height="56" rx="12" fill="var(--b)"/><rect x="216" y="116" width="152" height="70" rx="12" fill="var(--b)"/><rect x="22" y="240" width="130" height="80" rx="12" fill="var(--b)"/><rect x="216" y="240" width="152" height="80" rx="12" fill="var(--b)"/>
+  <circle cx="290" cy="280" r="4" fill="var(--c)"/><circle cx="310" cy="296" r="4" fill="var(--c)"/><circle cx="330" cy="280" r="4" fill="var(--c)"/><circle cx="270" cy="298" r="4" fill="var(--c)"/>
+</svg>
+<div class="pin" style="left:188px;top:352px"><b style="background:var(--c);width:36px;height:36px;font-size:16px">1</b><span>Registration desk</span></div>
+<div class="pin" style="left:290px;top:160px"><b style="background:var(--p)">2</b><span>Main stage</span></div>
+<div class="pin" style="left:296px;top:272px"><b style="background:var(--v)">3</b><span>Auto expo and stalls</span></div>
+<div class="pin" style="left:90px;top:174px"><b style="background:var(--y)">4</b><span>CSE Lab 3</span></div>
+</div>
+<a href="HostProgramme.html" aria-label="Back to step 4" style="position:absolute;left:12px;top:54px;width:44px;height:44px;border-radius:50%;background:var(--s1);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(0,0,0,.3)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+<div style="position:absolute;right:14px;top:62px;height:34px;padding:0 14px;border-radius:17px;background:var(--s1);font-size:13px;font-weight:700;display:flex;align-items:center;box-shadow:0 6px 14px rgba(0,0,0,.3)">Tap the map to move a pin</div>
+<main class="pg" style="position:absolute;left:0;right:0;top:380px;padding:14px 20px 0">
+  <div style="display:flex;align-items:center;gap:10px"><b class="t" style="font-size:26px;flex:1;line-height:1">Step 5 · Map</b><a href="HostHub.html" style="font-size:14px;font-weight:700;color:var(--mu)">All steps</a></div>
+  <p style="margin:6px 0 8px;font-size:13px;line-height:18px;color:var(--mu)">The registration desk comes first. Everything else is measured from it.</p>
+  <div style="border-radius:22px;background:var(--s1);overflow:hidden">
+    <div class="pl"><span class="n" style="background:var(--c)">1</span><b style="flex:1;font-size:15px">Registration desk</b><span style="font-size:13px;font-weight:700;color:var(--mu)">Pinned</span></div>
+    <a href="HostItemShow.html" class="pl"><span class="n" style="background:var(--p)">2</span><b style="flex:1;font-size:15px">Main stage · concert</b><span style="font-size:13px;font-weight:700;color:var(--mu)">3 min</span></a>
+    <a href="HostSponsor.html" class="pl"><span class="n" style="background:var(--v)">3</span><b style="flex:1;font-size:15px">Auto expo, 14 stalls</b><span style="font-size:13px;font-weight:700;color:var(--mu)">5 min</span></a>
+    <a href="HostItem.html" class="pl"><span class="n" style="background:var(--y)">4</span><b style="flex:1;font-size:15px">CSE Lab 3 · competitions</b><span style="font-size:13px;font-weight:700;color:var(--mu)">3 min</span></a>
+  </div>
+</main>
+<div style="position:absolute;left:14px;right:14px;bottom:24px;display:flex;gap:10px"><a href="HostProgramme.html" style="width:110px;height:56px;border-radius:28px;background:var(--s2);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center">Back</a><a href="HostLook.html" style="flex:1;height:56px;border-radius:28px;background:var(--y);color:var(--ink);font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center">Next: Look</a></div>
+</div>
+</body></html>

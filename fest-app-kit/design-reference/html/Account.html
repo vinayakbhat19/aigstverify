@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE;--nav:#0E0E12;--ok:#3DDC97;--bad:#FF6B6B}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB;--ok:#0C7A4B;--bad:#B42318}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.nav{position:absolute;left:14px;right:14px;bottom:20px;height:68px;border-radius:34px;background:var(--nav);border:1px solid #2A2A33;display:flex;align-items:center;justify-content:space-around;perspective:700px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.nv{width:54px;height:54px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10px;font-weight:700;color:#A5A5B0;transform-style:preserve-3d}
+.nv.on{transform:translateY(-12px) rotateX(16deg);background:var(--cl);color:#0A0A0A;box-shadow:0 12px 18px -4px var(--cl);animation:lift .5s cubic-bezier(.2,1.4,.4,1) both}
+.coin{position:relative;width:66px;height:66px;border-radius:50%;background:#000;border:2px solid #2A2A33;display:flex;align-items:center;justify-content:center;transform:translateY(-10px);box-shadow:0 10px 22px rgba(155,108,255,.5)}
+.coin::before,.coin::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--p);animation:ping 2.4s ease-out infinite}.coin::after{animation-delay:1.2s;border-color:var(--y)}
+.coin svg{animation:sway 4s ease-in-out infinite}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.g{border-radius:24px;background:var(--s1);overflow:hidden}
+.r{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;min-height:52px;font-size:16px;font-weight:600;border-bottom:1px solid var(--bd)}.r:last-child{border:0}
+.sw{width:50px;height:30px;border-radius:15px;background:var(--ok);position:relative;flex:none}.sw::after{content:"";position:absolute;right:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff}
+.ev{padding:10px 16px;border-bottom:1px solid var(--bd)}.ev:last-child{border:0}
+.ac{height:36px;padding:0 14px;border-radius:18px;border:1.5px solid var(--bd);font-size:13px;font-weight:700;display:inline-flex;align-items:center}
+@keyframes lift{from{transform:none;background:transparent}to{transform:translateY(-12px) rotateX(16deg)}}
+@keyframes sway{0%,100%{transform:rotateY(-16deg)}50%{transform:rotateY(16deg)}}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.9);opacity:0}}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="dark" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:50px 20px 0">
+  <h1 class="t" style="margin:0;font-size:36px;line-height:1">Profile</h1>
+  <div style="margin-top:12px;border-radius:28px;background:var(--c);color:var(--ink);padding:14px 16px;display:flex;align-items:center;gap:14px">
+    <span style="flex:1;display:flex;flex-direction:column;gap:2px"><span style="width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:6px">RM</span><b class="t" style="font-size:22px;line-height:1.05">Rohan Mehta</b><span style="font-size:13px;font-weight:600">FST-0412 · BVB College</span><a href="MyQr.html" style="margin-top:8px;height:38px;padding:0 16px;border-radius:19px;background:var(--ink);color:#fff;font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:8px;width:fit-content"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>Share QR</a></span>
+    <a href="MyQr.html" aria-label="Open my QR" style="background:#fff;border-radius:18px;padding:8px;display:block"><svg width="118" height="118" viewBox="0 0 21 21" shape-rendering="crispEdges" role="img" aria-label="Your QR code"><rect width="21" height="21" fill="#fff"/><path fill="#0A0A0A" d="M0 0h7v7H0zM14 0h7v7h-7zM0 14h7v7H0z"/><path fill="#fff" d="M1 1h5v5H1zM15 1h5v5h-5zM1 15h5v5H1z"/><path fill="#0A0A0A" d="M2 2h3v3H2zM16 2h3v3h-3zM2 16h3v3H2zM8 0h2v1H8zM11 0h1v2h-1zM8 2h1v2H8zM10 3h2v1h-2zM9 5h3v1H9zM8 7h2v1H8zM12 7h1v2h-1zM0 8h2v1H0zM3 8h1v2H3zM5 9h2v1H5zM8 9h2v2H8zM11 10h2v1h-2zM14 8h2v1h-2zM17 8h1v2h-1zM19 9h2v1h-2zM15 10h2v2h-2zM18 11h1v2h-1zM0 11h1v2H0zM2 11h2v1H2zM5 11h1v2H5zM8 12h1v2H8zM10 13h2v1h-2zM13 12h1v3h-1zM15 14h2v1h-2zM18 14h3v1h-3zM8 15h2v1H8zM11 15h1v2h-1zM13 16h2v1h-2zM16 16h1v3h-1zM18 17h2v1h-2zM8 18h1v3H8zM10 18h2v1h-2zM13 19h2v2h-2zM17 20h4v1h-4zM10 20h1v1h-1zM19 15h2v1h-2z"/></svg></a>
+  </div>
+  <div class="g" style="margin-top:12px"><a href="SignalMine.html" class="r"><span>My signals</span><span style="color:var(--mu)">›</span></a><a href="FestEnter.html" class="r"><span>Fest mode · Fiesta'26</span><span style="color:var(--mu)">Open ›</span></a><a href="CoordHome.html" class="r"><span>Coordinator tools · Quiz: Open</span><span style="color:var(--mu)">›</span></a><a href="AppSettings.html" class="r"><span>App settings</span><span style="color:var(--mu)">›</span></a><a href="Notifications.html" class="r"><span>Notifications</span><span style="color:var(--mu)">›</span></a><div class="r"><span>Keep my QR offline</span><span class="sw" aria-label="On"></span></div></div>
+  <div class="g" style="margin-top:12px"><a href="EditProfile.html" class="r"><span>Mobile</span><span style="color:var(--mu)">98XXX 40451 ›</span></a><a href="EditProfile.html" class="r"><span>Email</span><span style="color:var(--mu)">rohan@example.com ›</span></a><a href="EditProfile.html" class="r"><span>College</span><span style="color:var(--mu)">BVB College ›</span></a></div>
+  <div style="margin-top:16px;display:flex;justify-content:space-between;padding:0 6px;font-size:15px;font-weight:700"><a href="SignOut.html" style="color:var(--bad);min-height:44px;display:flex;align-items:center">Sign out</a><a href="DeleteAccount.html" style="color:var(--mu);min-height:44px;display:flex;align-items:center">Delete my account</a></div>
+</main>
+<nav class="nav" aria-label="Main">
+  <a class="nv" href="Home.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/></svg>Home</a>
+  <a class="nv" href="MyEvents.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16"/></svg>Events</a>
+  <a class="coin" href="SignalChoose.html" aria-label="Signal: raise or search"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke-width="10" stroke-linecap="round"><path d="M44.4 76.4A22 22 0 0 1 75.6 76.4" stroke="#FFD60A"/><path d="M33.1 65.1A38 38 0 0 1 86.9 65.1" stroke="#FF4FD8"/><path d="M21.8 53.8A54 54 0 0 1 98.2 53.8" stroke="#9B6CFF"/></g><circle cx="60" cy="92" r="10" fill="#22D3EE"/></svg></a>
+  <a class="nv" href="HostHub.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a4 4 0 0 1 0 6"/></svg>Host</a>
+  <a class="nv on" style="--cl:var(--c)" href="Account.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg>Me</a>
+</nav>
+</div>
+</body></html>

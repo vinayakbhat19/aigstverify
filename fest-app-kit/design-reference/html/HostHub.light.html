@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Host tab: 7 steps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE;--ok:#3DDC97}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB;--ok:#0C7A4B}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.s{display:flex;align-items:center;gap:14px;padding:8px 16px;min-height:58px;border-bottom:1px solid var(--bd)}.s:last-child{border:0}
+.n{width:34px;height:34px;border-radius:50%;flex:none;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.nav{position:absolute;left:14px;right:14px;bottom:20px;height:68px;border-radius:34px;background:#0E0E12;border:1px solid #2A2A33;display:flex;align-items:center;justify-content:space-around;perspective:700px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.nv{width:54px;height:54px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10px;font-weight:700;color:#A5A5B0;transform-style:preserve-3d}
+.nv.on{transform:translateY(-12px) rotateX(16deg);background:var(--cl);color:#0A0A0A;box-shadow:0 12px 18px -4px var(--cl);animation:lift .5s cubic-bezier(.2,1.4,.4,1) both}
+.coin{position:relative;width:66px;height:66px;border-radius:50%;background:#000;border:2px solid #2A2A33;display:flex;align-items:center;justify-content:center;transform:translateY(-10px);box-shadow:0 10px 22px rgba(155,108,255,.5)}
+.coin::before,.coin::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--p);animation:ping 2.4s ease-out infinite}.coin::after{animation-delay:1.2s;border-color:var(--y)}
+.coin svg{animation:sway 4s ease-in-out infinite}
+@keyframes lift{from{transform:none;background:transparent}to{transform:translateY(-12px) rotateX(16deg)}}
+@keyframes sway{0%,100%{transform:rotateY(-16deg)}50%{transform:rotateY(16deg)}}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.9);opacity:0}}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <div style="display:flex;align-items:center;justify-content:space-between"><h1 class="t" style="margin:0;font-size:40px;line-height:1">Host</h1><a href="HostAbout.html" style="height:40px;padding:0 16px;border-radius:20px;background:var(--v);color:var(--ink);font-size:14px;font-weight:800;display:inline-flex;align-items:center">+ New event</a></div>
+  <div style="margin-top:12px;font-size:15px;font-weight:700">Fiesta'26 · draft</div>
+  <div style="margin-top:8px;display:grid;grid-template-columns:repeat(7,1fr);gap:5px" role="img" aria-label="1 of 7 steps done"><span style="height:7px;border-radius:4px;background:var(--y)"></span><span style="height:7px;border-radius:4px;background:var(--s3)"></span><span style="height:7px;border-radius:4px;background:var(--s3)"></span><span style="height:7px;border-radius:4px;background:var(--s3)"></span><span style="height:7px;border-radius:4px;background:var(--s3)"></span><span style="height:7px;border-radius:4px;background:var(--s3)"></span><span style="height:7px;border-radius:4px;background:var(--s3)"></span></div>
+  <div style="margin-top:6px;font-size:13px;color:var(--mu)">1 of 7 done. Nothing is public until step 7.</div>
+  <div style="margin-top:12px;border-radius:26px;background:var(--s1);overflow:hidden">
+    <a href="HostBasics.html" class="s"><span class="n" style="background:var(--ok)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Name, logo and theme</b></span><span style="font-size:13px;font-weight:700;color:var(--ok)">Done</span></a>
+    <a href="HostSchedule.html" class="s"><span class="n" style="background:var(--p)">2</span><b style="flex:1;font-size:16px">Schedule</b><span style="font-size:13px;font-weight:800">Next</span></a>
+    <a href="HostTeam.html" class="s"><span class="n" style="background:var(--v)">3</span><b style="flex:1;font-size:16px">Sponsors and management</b><span style="font-size:13px;color:var(--mu)">To do</span></a>
+    <a href="HostProgramme.html" class="s"><span class="n" style="background:var(--c)">4</span><b style="flex:1;font-size:16px">Events, concerts, stalls</b><span style="font-size:13px;color:var(--mu)">To do</span></a>
+    <a href="HostMap.html" class="s"><span class="n" style="background:var(--y)">5</span><b style="flex:1;font-size:16px">Map</b><span style="font-size:13px;color:var(--mu)">To do</span></a>
+    <a href="HostLook.html" class="s"><span class="n" style="background:var(--p)">6</span><b style="flex:1;font-size:16px">Look and intro</b><span style="font-size:13px;color:var(--mu)">To do</span></a>
+    <a href="HostPublish.html" class="s"><span class="n" style="background:var(--v)">7</span><b style="flex:1;font-size:16px">Publish</b><span style="font-size:13px;color:var(--mu)">To do</span></a>
+  </div>
+</main>
+<div style="position:absolute;left:14px;right:14px;bottom:104px"><a href="HostSchedule.html" style="height:54px;border-radius:27px;background:var(--p);color:var(--ink);font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 26px -8px rgba(255,79,216,.6)">Continue: Schedule</a></div>
+<nav class="nav" aria-label="Main">
+  <a class="nv" href="Home.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/></svg>Home</a>
+  <a class="nv" href="MyEvents.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16"/></svg>Events</a>
+  <a class="coin" href="SignalChoose.html" aria-label="Signal: raise or search"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke-width="10" stroke-linecap="round"><path d="M44.4 76.4A22 22 0 0 1 75.6 76.4" stroke="#FFD60A"/><path d="M33.1 65.1A38 38 0 0 1 86.9 65.1" stroke="#FF4FD8"/><path d="M21.8 53.8A54 54 0 0 1 98.2 53.8" stroke="#9B6CFF"/></g><circle cx="60" cy="92" r="10" fill="#22D3EE"/></svg></a>
+  <a class="nv on" style="--cl:var(--v)" href="HostHub.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a4 4 0 0 1 0 6"/></svg>Host</a>
+  <a class="nv" href="Account.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg>Me</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Intro page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.stack{position:absolute;left:50%;top:150px;width:0;height:0;perspective:900px}
+.c{position:absolute;left:-120px;top:-10px;width:240px;height:150px;border-radius:30px;padding:18px;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 24px 40px -12px rgba(0,0,0,.6);transform-origin:50% 100%}
+.c1{background:var(--v);transform:translateY(-20px) rotateX(18deg) rotateZ(-8deg) translateX(-26px);animation:f1 6s ease-in-out infinite}
+.c2{background:var(--p);transform:translateY(60px) rotateX(12deg) rotateZ(5deg) translateX(30px);animation:f2 6s ease-in-out infinite}
+.c3{background:var(--y);transform:translateY(140px) rotateX(8deg) rotateZ(-3deg);animation:f3 6s ease-in-out infinite}
+.pg{animation:rise .5s cubic-bezier(.2,.9,.3,1) both}
+@keyframes f1{0%,100%{transform:translateY(-20px) rotateX(18deg) rotateZ(-8deg) translateX(-26px)}50%{transform:translateY(-30px) rotateX(20deg) rotateZ(-9deg) translateX(-30px)}}
+@keyframes f2{0%,100%{transform:translateY(60px) rotateX(12deg) rotateZ(5deg) translateX(30px)}50%{transform:translateY(50px) rotateX(14deg) rotateZ(6deg) translateX(34px)}}
+@keyframes f3{0%,100%{transform:translateY(140px) rotateX(8deg) rotateZ(-3deg)}50%{transform:translateY(130px) rotateX(10deg) rotateZ(-2deg)}}
+@keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<div style="position:absolute;left:20px;top:54px;display:flex;align-items:center;gap:10px"><svg width="40" height="40" viewBox="0 0 120 120" role="img" aria-label="Signals"><rect width="120" height="120" rx="28" fill="#000000"/><g fill="none" stroke-width="9" stroke-linecap="round"><path d="M44.4 76.4A22 22 0 0 1 75.6 76.4" stroke="#FFD60A"/><path d="M33.1 65.1A38 38 0 0 1 86.9 65.1" stroke="#FF4FD8"/><path d="M21.8 53.8A54 54 0 0 1 98.2 53.8" stroke="#9B6CFF"/></g><circle cx="60" cy="92" r="9" fill="#22D3EE"/></svg><b class="t" style="font-size:22px">Signals</b></div>
+<div class="stack">
+  <div class="c c1"><b class="t" style="font-size:26px;line-height:1.05">Host your<br>event</b><span style="font-size:13px;font-weight:700">7 steps, then publish</span></div>
+  <div class="c c2"><b class="t" style="font-size:26px;line-height:1.05">Raise a<br>signal</b><span style="font-size:13px;font-weight:700">People near you see it</span></div>
+  <div class="c c3"><b class="t" style="font-size:26px;line-height:1.05">Join<br>events</b><span style="font-size:13px;font-weight:700">Register by QR</span></div>
+</div>
+<div class="pg" style="position:absolute;left:20px;right:20px;bottom:30px">
+  <h1 class="t" style="margin:0;font-size:44px;line-height:.98">Find your<br>people.<br><span style="color:var(--y)">Host your event.</span></h1>
+  <div style="margin-top:22px;display:flex;flex-direction:column;gap:10px">
+    <a href="SignUp.html" style="height:58px;border-radius:29px;background:var(--y);color:var(--ink);font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 26px -8px rgba(255,214,10,.5)">Get started</a>
+    <a href="Login.html" style="height:54px;border-radius:27px;border:1.5px solid var(--bd);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center">I already have an account</a>
+  </div>
+</div>
+</div>
+</body></html>

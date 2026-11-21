@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Forgot password</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.f{display:flex;align-items:center;gap:12px;padding:0 18px;min-height:60px}
+.f label{width:78px;font-size:14px;color:var(--mu);flex:none}
+.f input{flex:1;min-width:0;height:46px;background:transparent;border:0;color:var(--tx);font:inherit;font-size:16px;font-weight:600;outline:none}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <a href="Login.html" aria-label="Back to log in" style="width:44px;height:44px;margin-left:-8px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+  <h1 class="t" style="margin:6px 0 0;font-size:44px;line-height:.98">Forgot your<br>password?</h1>
+  <p style="margin:12px 0 0;font-size:15px;line-height:22px;color:var(--mu)">Enter your email. We will send a link to choose a new one.</p>
+  <div style="margin-top:22px;border-radius:26px;background:var(--s1)"><div class="f"><label for="e">Email</label><input id="e" type="email" value="rohan@example.com" autocomplete="email"></div></div>
+  <a href="ForgotSent.html" style="margin-top:20px;height:58px;border-radius:29px;background:var(--y);color:var(--ink);font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 26px -8px rgba(255,214,10,.5)">Send reset link</a>
+  <a href="Login.html" style="margin-top:10px;height:54px;border-radius:27px;border:1.5px solid var(--bd);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center">Back to log in</a>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My QR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE;--nav:#0E0E12;--ok:#3DDC97;--bad:#FF6B6B}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB;--ok:#0C7A4B;--bad:#B42318}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.nav{position:absolute;left:14px;right:14px;bottom:20px;height:68px;border-radius:34px;background:var(--nav);border:1px solid #2A2A33;display:flex;align-items:center;justify-content:space-around;perspective:700px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.nv{width:54px;height:54px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10px;font-weight:700;color:#A5A5B0;transform-style:preserve-3d}
+.coin{width:62px;height:62px;border-radius:50%;background:#000;border:2px solid var(--v);display:flex;align-items:center;justify-content:center;animation:sway 4s ease-in-out infinite;box-shadow:0 0 0 4px rgba(155,108,255,.25),0 10px 22px rgba(155,108,255,.5);transform:translateY(-8px)}
+.tk{animation:tilt 5s ease-in-out infinite;transform-style:preserve-3d}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.ev{display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:62px}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+@keyframes sway{0%,100%{transform:translateY(-8px) rotateY(-14deg)}50%{transform:translateY(-8px) rotateY(14deg)}}
+@keyframes tilt{0%,100%{transform:perspective(800px) rotateX(5deg) rotateY(-7deg)}50%{transform:perspective(800px) rotateX(2deg) rotateY(7deg)}}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pulse{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+.live{position:relative;display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok)}.live::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--ok);animation:pulse 1.8s ease-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.coin{transform:translateY(-8px)}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <div style="display:flex;align-items:center;justify-content:space-between"><h1 class="t" style="margin:0;font-size:40px;line-height:1">My QR</h1><span style="display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:17px;background:var(--s1);font-size:13px;font-weight:700"><span class="live"></span>Saved offline</span></div>
+
+  <div class="tk" style="margin-top:20px;border-radius:30px;overflow:hidden;background:#FFFFFF;color:#0A0A0A;box-shadow:0 26px 40px -14px rgba(255,79,216,.35)">
+    <div style="background:var(--y);padding:16px 20px;display:flex;align-items:center;justify-content:space-between"><span><b class="t" style="font-size:22px;display:block">Rohan Mehta</b><span style="font-size:13px;font-weight:600">BVB College, Hubballi</span></span><span style="font-family:Bungee;font-size:15px">FST-0412</span></div>
+    <div style="border-top:2px dashed #0A0A0A33;display:flex;justify-content:center;padding:18px 0 16px">
+      <svg width="168" height="168" viewBox="0 0 21 21" shape-rendering="crispEdges" role="img" aria-label="QR code for FST-0412"><rect width="21" height="21" fill="#fff"/><path fill="#0A0A0A" d="M0 0h7v7H0zM14 0h7v7h-7zM0 14h7v7H0z"/><path fill="#fff" d="M1 1h5v5H1zM15 1h5v5h-5zM1 15h5v5H1z"/><path fill="#0A0A0A" d="M2 2h3v3H2zM16 2h3v3h-3zM2 16h3v3H2zM8 0h2v1H8zM11 0h1v2h-1zM8 2h1v2H8zM10 3h2v1h-2zM9 5h3v1H9zM8 7h2v1H8zM12 7h1v2h-1zM0 8h2v1H0zM3 8h1v2H3zM5 9h2v1H5zM8 9h2v2H8zM11 10h2v1h-2zM14 8h2v1h-2zM17 8h1v2h-1zM19 9h2v1h-2zM15 10h2v2h-2zM18 11h1v2h-1zM0 11h1v2H0zM2 11h2v1H2zM5 11h1v2H5zM8 12h1v2H8zM10 13h2v1h-2zM13 12h1v3h-1zM15 14h2v1h-2zM18 14h3v1h-3zM8 15h2v1H8zM11 15h1v2h-1zM13 16h2v1h-2zM16 16h1v3h-1zM18 17h2v1h-2zM8 18h1v3H8zM10 18h2v1h-2zM13 19h2v2h-2zM17 20h4v1h-4zM10 20h1v1h-1zM19 15h2v1h-2z"/></svg>
+    </div>
+  </div>
+
+  <div style="margin:20px 4px 8px;display:flex;align-items:baseline;justify-content:space-between"><h2 class="t" style="margin:0;font-size:22px">Your events</h2><span style="font-size:13px;color:var(--mu)">Updated 10:42 AM</span></div>
+  <div style="border-radius:24px;background:var(--s1);overflow:hidden">
+    <div class="ev" style="border-bottom:1px solid var(--bd)"><span class="dot" style="background:var(--ok)"></span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">CSE: 24-hour Hackathon</b><span style="font-size:13px;color:var(--mu)">CSE Lab 3 · 9:30 AM</span></span><b style="font-size:14px;color:var(--ok)">Paid</b></div>
+    <div class="ev" style="border-bottom:1px solid var(--bd)"><span class="dot" style="background:var(--y)"></span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Dance: Solo</b><span style="font-size:13px;color:var(--mu)">Open Air Theatre · 2:00 PM</span></span><b style="font-size:14px">Not paid</b></div>
+    <div class="ev" style="border:1.5px dashed var(--s3);margin:6px;border-radius:18px"><span class="dot" style="background:var(--s3)"></span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px;color:var(--mu);text-decoration:line-through;text-decoration-style:dashed">Quiz: Open</b><span style="font-size:13px;color:var(--mu)">Seminar Hall · attended</span></span><b style="font-size:14px;color:var(--mu)">Completed</b></div>
+  </div>
+  <div style="margin:8px 4px 0;font-size:12px;line-height:18px;color:var(--mu)">Works with no network. Not paid? Pay at the registration desk, then pull to refresh.</div>
+</main>
+<div style="position:absolute;left:14px;right:14px;bottom:20px;display:flex;gap:10px"><a href="Account.html" style="flex:1;height:54px;border-radius:27px;background:var(--s2);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center">Back to profile</a><a href="Account.html" style="flex:1;height:54px;border-radius:27px;background:var(--y);color:var(--ink);font-size:16px;font-weight:800;display:flex;align-items:center;justify-content:center">Share QR</a></div>
+</div>
+</body></html>

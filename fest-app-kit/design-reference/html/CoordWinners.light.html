@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Winners and end event</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE;--nav:#0E0E12;--bad:#FF6B6B}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB;--bad:#E5484D}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.nav{position:absolute;left:14px;right:14px;bottom:20px;height:68px;border-radius:34px;background:var(--nav);border:1px solid #2A2A33;display:flex;align-items:center;justify-content:space-around;perspective:700px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.nv{width:64px;height:54px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10px;font-weight:700;color:#A5A5B0;transform-style:preserve-3d}
+.nv.on{transform:translateY(-12px) rotateX(16deg);background:var(--cl);color:#0A0A0A;box-shadow:0 12px 18px -4px var(--cl);animation:lift .5s cubic-bezier(.2,1.4,.4,1) both}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.f{display:flex;align-items:center;gap:12px;padding:0 16px;min-height:56px;border-bottom:1px solid var(--bd)}.f:last-child{border:0}
+.f .n{width:30px;height:30px;border-radius:50%;flex:none;font-weight:800;font-size:14px;color:var(--ink);display:flex;align-items:center;justify-content:center}
+.f input{flex:1;min-width:0;height:44px;background:transparent;border:0;color:var(--tx);font:inherit;font-size:16px;font-weight:600;outline:none}
+.f input:focus-visible{outline:2px solid var(--v);outline-offset:2px;border-radius:8px}
+@keyframes lift{from{transform:none;background:transparent}to{transform:translateY(-12px) rotateX(16deg)}}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <span style="font-size:14px;font-weight:600;color:var(--mu)">Quiz: Open</span>
+  <h1 class="t" style="margin:2px 0 0;font-size:38px;line-height:1">Winners and<br>end event</h1>
+  <div style="margin-top:14px;border-radius:24px;background:var(--s1);overflow:hidden">
+    <div class="f"><span class="n" style="background:var(--y)">1</span><input aria-label="1st place" value="Team Zero Day (FST-0390)"></div>
+    <div class="f"><span class="n" style="background:var(--c)">2</span><input aria-label="2nd place" value="Rohan Mehta (FST-0412)"></div>
+    <div class="f"><span class="n" style="background:var(--p)">3</span><input aria-label="3rd place" value="Meera D. (FST-0402)"></div>
+  </div>
+  <div style="margin-top:14px;border-radius:26px;background:var(--s1);padding:16px 18px;border:1.5px solid var(--bd)"><b style="font-size:17px">Ending this event</b><div style="margin-top:6px;font-size:14px;line-height:21px;color:var(--mu)">Results go live on every participant's phone and the fest page. The 29 who did not come are marked absent. You cannot scan after this.</div></div>
+  <a href="CoordEnded.html" style="margin-top:14px;height:58px;border-radius:29px;background:var(--bad);color:var(--ink);font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center">End event and publish results</a>
+  <div style="margin:8px 6px 0;font-size:12px;color:var(--mu)">Wrong after ending? The main organiser can reopen it.</div>
+</main>
+<nav class="nav" aria-label="Coordinator">
+  <a class="nv" href="CoordHome.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/></svg>Home</a>
+  <a class="nv" href="CoordScan.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"/></svg>Scan</a>
+  <a class="nv" href="CoordList.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>List</a>
+  <a class="nv on" style="--cl:var(--v)" href="CoordWinners.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM12 13v4M8 20h8"/></svg>Winners</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coordinator phone: home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE;--nav:#0E0E12;--ok:#3DDC97}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB;--ok:#0C7A4B}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.nav{position:absolute;left:14px;right:14px;bottom:20px;height:68px;border-radius:34px;background:var(--nav);border:1px solid #2A2A33;display:flex;align-items:center;justify-content:space-around;perspective:700px;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.nv{width:64px;height:54px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10px;font-weight:700;color:#A5A5B0;transform-style:preserve-3d}
+.nv.on{transform:translateY(-12px) rotateX(16deg);background:var(--cl);color:#0A0A0A;box-shadow:0 12px 18px -4px var(--cl);animation:lift .5s cubic-bezier(.2,1.4,.4,1) both}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.g{border-radius:24px;background:var(--s1);overflow:hidden}
+.r{display:flex;align-items:center;gap:12px;padding:10px 16px;min-height:60px;border-bottom:1px solid var(--bd)}.r:last-child{border:0}
+@keyframes lift{from{transform:none;background:transparent}to{transform:translateY(-12px) rotateX(16deg)}}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pulse{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+.live{position:relative;display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok)}.live::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--ok);animation:pulse 1.8s ease-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <div style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:14px;font-weight:600;color:var(--mu)">Event coordinator · Fiesta'26</span><span style="display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-radius:16px;background:var(--s1);font-size:12px;font-weight:700"><span class="live"></span>List saved offline</span></div>
+  <h1 class="t" style="margin:6px 0 0;font-size:40px;line-height:1">Quiz: Open</h1>
+  <div style="margin-top:16px;display:grid;grid-template-columns:19fr 29fr;gap:4px" role="img" aria-label="19 present, 29 not here yet"><span style="height:10px;border-radius:5px;background:var(--ok)"></span><span style="height:10px;border-radius:5px;background:var(--s3)"></span></div>
+  <div style="margin-top:8px;font-size:15px;font-weight:600"><b>48</b> registered · <b style="color:var(--ok)">19</b> present · <b>29</b> not here yet</div>
+  <a href="CoordScan.html" style="margin-top:16px;height:68px;border-radius:34px;background:var(--c);color:var(--ink);font-size:19px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 16px 28px -10px rgba(34,211,238,.6)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"/></svg>Scan a QR</a>
+  <div style="margin-top:10px;display:flex;gap:10px"><a href="CoordList.html" style="flex:1;height:52px;border-radius:26px;background:var(--s1);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center">Search the list</a><a href="CoordWinners.html" style="flex:1;height:52px;border-radius:26px;background:var(--s1);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center">Winners and end</a></div>
+  <div class="g" style="margin-top:14px">
+    <div class="r"><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:13px;color:var(--mu)">Venue and time</span><b style="font-size:16px">Seminar Hall · 11:00 AM</b></span><a href="FestMap.html" style="font-size:14px;font-weight:800;color:var(--c)">Change venue</a></div>
+    <div class="r"><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:13px;color:var(--mu)">Main organiser</span><b style="font-size:16px">Prof. Kulkarni</b></span><a href="tel:+919800010002" style="height:40px;padding:0 18px;border-radius:20px;border:1.5px solid var(--bd);font-size:14px;font-weight:700;display:inline-flex;align-items:center">Call</a></div>
+  </div>
+  <div style="margin:10px 6px 0;font-size:12px;line-height:18px;color:var(--mu)">Last synced 10:50 AM. Scans work with no network and upload when it returns. Only you see this list.</div>
+</main>
+<nav class="nav" aria-label="Coordinator">
+  <a class="nv on" style="--cl:var(--y)" href="CoordHome.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/></svg>Home</a>
+  <a class="nv" href="CoordScan.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"/></svg>Scan</a>
+  <a class="nv" href="CoordList.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>List</a>
+  <a class="nv" href="CoordWinners.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM12 13v4M8 20h8"/></svg>Winners</a>
+</nav>
+</div>
+</body></html>

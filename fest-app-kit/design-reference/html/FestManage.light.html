@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manage: host and coordinator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0818}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.fs{--bg:#0E0818;--hd:#2A1450;--card:#1F1230;--line:#3B2758;--tx:#F4F2FA;--mu:#BDB8CF;--y:#FFD60A;--p:#FF4FD8;--v:#9B6CFF;--c:#22D3EE;--ink:#0E0818}
+.g{border:2px solid var(--line);border-radius:22px;background:var(--card);overflow:hidden}
+.r{display:flex;align-items:center;gap:10px;padding:10px 14px;min-height:60px;border-top:1px solid var(--line)}.r:first-child{border:0}
+.ps{font-size:11px;font-weight:800;padding:3px 8px;border-radius:8px;color:var(--ink)}
+.h{margin:14px 4px 8px;font-size:18px;font-weight:800;display:flex;align-items:center;gap:8px}
+.tag{font-size:11px;font-weight:800;color:var(--ink);padding:3px 9px;border-radius:9px}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="fs" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:46px 14px 0">
+  <div style="display:flex;align-items:center;gap:10px"><a href="FestProfile.html" aria-label="Back to profile" style="width:44px;height:44px;border-radius:14px;border:2px solid var(--line);display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a><b style="font-size:28px;letter-spacing:-.03em">Manage</b></div>
+  <div class="h"><span>As host</span><span class="tag" style="background:var(--y)">ONLY THE HOST</span></div>
+  <div class="g">
+    <a href="HostHub.html" class="r"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Manage Fiesta'26</b><span style="font-size:12px;color:var(--mu)">Edit details, schedule, map, publish</span></span><span style="font-size:20px;font-weight:800;color:var(--y)">›</span></a>
+    <div class="r" style="flex-direction:column;align-items:stretch;gap:8px"><b style="font-size:14px;color:var(--mu)">Roles and access you gave</b>
+      <a href="HostMember.html" style="display:flex;align-items:center;gap:10px"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:15px">Karthik N. · Robo Race</b><span style="margin-top:4px;display:flex;gap:4px;flex-wrap:wrap"><span class="ps" style="background:var(--c)">Scan</span><span class="ps" style="background:var(--p)">Mark present</span><span class="ps" style="background:var(--y)">Winners</span></span></span><span style="font-size:20px;font-weight:800;color:var(--y)">›</span></a>
+      <a href="HostMember.html" style="display:flex;align-items:center;gap:10px"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:15px">Desk team (3)</b><span style="margin-top:4px;display:flex;gap:4px;flex-wrap:wrap"><span class="ps" style="background:var(--v)">Mark paid</span><span class="ps" style="background:var(--c)">Search by number</span></span></span><span style="font-size:20px;font-weight:800;color:var(--y)">›</span></a>
+    </div>
+    <a href="HostMember.html" class="r"><span style="flex:1;font-size:16px;font-weight:800;color:var(--y)">+ Add a coordinator</span></a>
+  </div>
+  <div class="h"><span>As coordinator</span><span class="tag" style="background:var(--c)">YOUR EVENTS</span></div>
+  <div class="g">
+    <a href="CoordHome.html" class="r"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Technical Quiz</b><span style="font-size:12px;color:var(--mu)">48 registered · scan, list, winners</span></span><span style="font-size:20px;font-weight:800;color:var(--y)">›</span></a>
+    <a href="CoordHome.html" class="r"><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:16px">Robo Race</b><span style="font-size:12px;color:var(--mu)">Live · results after you end it</span></span><span style="font-size:20px;font-weight:800;color:var(--y)">›</span></a>
+  </div>
+  <div style="margin:10px 6px 0;font-size:12px;line-height:18px;color:var(--mu)">Only the host who created the fest can assign roles. Each coordinator sees only their own events here. Each event has its own map, help contact and rules.</div>
+</main>
+</div>
+</body></html>

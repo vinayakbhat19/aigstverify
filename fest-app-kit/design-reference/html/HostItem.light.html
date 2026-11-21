@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Add a competition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bungee&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000}
+*{box-sizing:border-box}a{color:inherit;text-decoration:none}
+.sg{--bg:#000;--s1:#131318;--s2:#1C1C23;--s3:#272730;--tx:#F5F5F7;--mu:#A5A5B0;--bd:#2A2A33;--ink:#0A0A0A;--y:#FFD60A;--p:#FF8AB8;--v:#9B6CFF;--c:#22D3EE}
+.sg[data-theme=light]{--bg:#F4F1EA;--s1:#FFFFFF;--s2:#ECE8DF;--s3:#DED9CC;--tx:#0A0A0A;--mu:#5A5953;--bd:#DDD8CB}
+.t{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em}
+.pg{animation:rise .45s cubic-bezier(.2,.9,.3,1) both}
+.f{display:flex;align-items:center;gap:12px;padding:0 18px;min-height:52px;border-bottom:1px solid var(--bd)}.f:last-child{border:0}
+.f label{width:84px;font-size:13px;color:var(--mu);flex:none}
+.f input{flex:1;min-width:0;height:42px;background:transparent;border:0;color:var(--tx);font:inherit;font-size:15px;font-weight:600;outline:none}
+.f input:focus-visible{outline:2px solid var(--v);outline-offset:2px;border-radius:8px}
+.pre{height:38px;padding:0 14px;border-radius:19px;font-size:13px;font-weight:800;display:inline-flex;align-items:center;white-space:nowrap;flex:none;background:var(--s1)}.pre.on{background:var(--y);color:var(--ink)}
+textarea{width:100%;height:78px;border:0;border-radius:20px;background:var(--s1);color:var(--tx);font:inherit;font-size:14px;font-weight:500;line-height:20px;padding:12px 16px;resize:none;outline:none}
+.r{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 16px;font-size:14px;font-weight:600}
+.sw{width:46px;height:28px;border-radius:14px;background:var(--v);position:relative;flex:none}.sw::after{content:"";position:absolute;right:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff}
+@keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+
+<div class="sg" data-theme="light" style="width:390px;height:844px;position:relative;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;overflow:hidden">
+<main class="pg" style="padding:54px 20px 0">
+  <div style="display:flex;align-items:center;gap:10px"><a href="HostProgramme.html" aria-label="Back to the list" style="width:44px;height:44px;margin-left:-8px;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a><span style="flex:1;font-size:14px;font-weight:600;color:var(--mu)">Step 4 · add a competition</span></div>
+  <div style="display:flex;gap:8px;overflow:hidden;margin-right:-20px"><span class="pre on">Competition</span><a href="HostItemShow.html" class="pre">Concert</a><a href="HostItemShow.html" class="pre">Stall</a><a href="HostItemShow.html" class="pre">Expo</a></div>
+  <div style="margin-top:10px;border-radius:24px;background:var(--s1);overflow:hidden">
+    <div class="f"><label for="n">Name</label><input id="n" value="Robo Race"></div>
+    <div class="f"><label for="d">Date</label><input id="d" value="Day 2 · 26 Nov · 11:00 AM"></div>
+    <div class="f"><label for="v">Venue</label><input id="v" value="Mechanical Block, Hall 2"></div>
+    <div class="f"><label for="c">Coordinator</label><input id="c" value="Karthik N. · 98XXX 62210"></div>
+    <div class="f"><label for="h">Help contact</label><input id="h" value="Ankita K. · 98XXX 77120"></div>
+  </div>
+  <div style="margin:10px 4px 6px;font-size:13px;font-weight:600;color:var(--mu)">Rules</div>
+  <textarea aria-label="Rules">Teams of 2 to 4. Bot must fit in 30 cm. Two rounds, fastest lap wins. Judges' decision is final.</textarea>
+  <div style="margin-top:10px;border-radius:24px;background:var(--s1);overflow:hidden"><div class="r"><span>People must register</span><span class="sw" aria-label="On"></span></div><div class="r" style="border-top:1px solid var(--bd)"><span>Fee, paid at the desk</span><b>₹150</b></div></div>
+  <a href="HostMap.html" style="margin-top:10px;height:48px;border-radius:24px;border:1.5px solid var(--bd);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center">Pin the venue on the map</a>
+</main>
+<div style="position:absolute;left:14px;right:14px;bottom:24px;display:flex;gap:10px"><a href="HostProgramme.html" style="width:110px;height:56px;border-radius:28px;background:var(--s2);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center">Cancel</a><a href="HostProgramme.html" style="flex:1;height:56px;border-radius:28px;background:var(--y);color:var(--ink);font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center">Save competition</a></div>
+</div>
+</body></html>
